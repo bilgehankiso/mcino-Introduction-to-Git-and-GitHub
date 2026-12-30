@@ -33,21 +33,3 @@ bash simple-interest.sh
 python3 compound_interest.py
 ```
 
-Both programs prompt for their inputs. No automated test suite is included.
-
-## Architecture and Integrations
-
-The scripts read values interactively from standard input and print results to standard output. They do not
-share state, call external APIs, or persist results.
-
-## Roadmap and Known Limitations
-
-- These are educational command-line examples and do not validate financial inputs beyond the shell/Python
-  conversion performed by each program.
-- No TODO/FIXME markers or automated tests were found.
-
-## Verification Required
-
-The former README included a generic `© 2022 XYZ, Inc.` attribution that cannot be verified from the tracked
-source; the source comments instead attribute the sample scripts to IBM/Upkar Lidder. Confirm the intended
-copyright/attribution before publishing.
